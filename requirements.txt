@@ -1,0 +1,9 @@
+streamlit
+opencv-python-headless
+Pillow
+torch
+torchvision
+pytorchcv
+rmn
+gdown
+numpy
